@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Hashim 👋
 
-<!--
-**thevoidbyte/thevoidbyte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring **AI Engineer** passionate about technology, problem-solving, and building things with code.
 
-Here are some ideas to get you started:
+- 🌱 Currently learning **Python and AI Engineering**
+- 🔭 Exploring AI, automation, and software development
+- 🛠️ Working on personal projects to turn ideas into reality
+- 🎯 My goal is to become an AI Engineer and build meaningful products.
+- 💡 Interested in learning new technologies and solving real-world problems.
+- 📫 Open to learning, collaboration, and connecting with fellow developers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ A little about me
+I believe in learning by building, staying curious, and improving one step at a time.
+
+**Always learning. Always building.**
